@@ -4,7 +4,7 @@
 
 ## 1. 安装环境
 
-在解包后的仓库根目录运行下面的命令。需要 Linux x86_64、[uv](https://docs.astral.sh/uv/getting-started/installation/) 和首次安装时访问 PyPI 与 PyTorch 下载站的网络。uv 按 `uv.lock` 安装 Python 3.12 对应的锁定依赖，并创建 `.venv/`。如果系统没有 Python 3.12，uv 会尝试下载它。
+在克隆或解包后的仓库根目录运行下面的命令。需要 Linux x86_64、[uv](https://docs.astral.sh/uv/getting-started/installation/) 和首次安装时访问 PyPI 与 PyTorch 下载站的网络。uv 按 `uv.lock` 安装 Python 3.12 对应的锁定依赖，并创建 `.venv/`。如果系统没有 Python 3.12，uv 会尝试下载它。
 
 ```bash
 # CPU
@@ -18,10 +18,22 @@ uv sync --locked --extra cu128
 
 ## 2. 数据准备
 
-随包提供 OMat24 1% 的 ASE LMDB 数据、分片清单、校验和与 CC BY 4.0 归属说明。训练、验证、测试集分别包含 **1,009,850**、**107,732** 和 **53,727** 个结构，共约 3.20 GiB 原始文件。详见 [数据说明](data/omat24-1pct/README.md)。
+从 Meta 的 [OMat24 数据卡](https://huggingface.co/datasets/facebook/OMAT24#1m-subsplit) 下载官方 **1M Subsplit**。本仓库使用该划分中的 **1,009,850** 个训练结构、**107,732** 个验证结构和 **53,727** 个测试结构。下载约 2.12 GiB，解压后约 3.20 GiB。分片清单、校验和与 CC BY 4.0 归属见 [数据说明](data/omat24-1pct/README.md)。
+
+在新克隆的仓库根目录运行下面的命令。解包后的交付目录若已包含 `data/omat24-1pct/raw/`，可以直接运行校验。
 
 ```bash
-# 核对随包的原始分片
+curl --fail --location --retry 3 --continue-at - \
+  --output omat24_1M_251210.tar.gz \
+  https://dl.fbaipublicfiles.com/opencatalystproject/data/omat/251210/omat24_1M_251210.tar.gz
+mkdir -p data/omat24-1pct/raw
+tar -xzf omat24_1M_251210.tar.gz -C data/omat24-1pct/raw
+```
+
+解压后应出现 `data/omat24-1pct/raw/{train,val,test}/`。每个划分包含 11 个子数据集目录，每个目录内有 ASE LMDB 和 `metadata.npz`。先校验原始分片，再准备短跑或完整训练数据。
+
+```bash
+# 核对原始分片
 (cd data/omat24-1pct && sha256sum -c SHA256SUMS)
 
 # 用 44 个训练、11 个验证、11 个测试结构验证运行链路
