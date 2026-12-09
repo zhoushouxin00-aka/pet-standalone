@@ -78,12 +78,15 @@ uv run --no-sync mtt export runs/pet-full/conservative/model.ckpt \
 
 ## 4. 测试集评估
 
-训练完成后，用 `evaluate.yaml` 在独立 test 划分评估最终模型。命令在终端输出能量、力和应变梯度对应的 MAE 与 RMSE，并保存逐结构预测。完整测试集可将 `--output` 改为 `runs/pet-full/test-predictions/`，保留结尾的斜杠以流式写出 memmap。两个阶段的验证指标可在各自 `train.log` 查看。[Metatrain 评估选项](https://docs.metatensor.org/metatrain/latest/getting-started/eval_yaml_config.html)
+训练完成后，用 `evaluate.yaml` 在独立 test 划分评估最终模型。命令在终端输出能量、力和应变梯度对应的 MAE 与 RMSE，并将逐结构预测写入当前目录。完整测试集可以在 `runs/pet-full` 下运行，并传入 `--output test-predictions/`，通过结尾的斜杠选择流式写出的 memmap 格式。两个阶段的验证指标可在各自 `train.log` 查看。[Metatrain 评估选项](https://docs.metatensor.org/metatrain/latest/getting-started/eval_yaml_config.html)
 
 ```bash
-OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 uv run --no-sync mtt eval \
-  runs/smoke/conservative/model.pt runs/smoke/evaluate.yaml \
-  --batch-size 2 --no-warm-up --output runs/smoke/test-predictions.extxyz
+(
+  cd runs/smoke
+  OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 uv run --no-sync mtt eval \
+    conservative/model.pt evaluate.yaml \
+    --batch-size 2 --no-warm-up --output test-predictions.extxyz
+)
 ```
 
 Metatrain 会对总能量和相关应变梯度做每原子归一化。若需要以 eV/Å³ 查看某个晶体的物理应力，使用下面的单点推理命令。
