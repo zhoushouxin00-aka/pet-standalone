@@ -1,0 +1,13 @@
+architecture:
+  model:
+    d_pet: 16
+    d_head: 16
+    d_node: 16
+    d_feedforward: 32
+    num_heads: 2
+    num_attention_layers: 1
+    num_gnn_layers: 1
+  training:
+    batch_size: 2
+    num_epochs: 1
+    num_workers: 0

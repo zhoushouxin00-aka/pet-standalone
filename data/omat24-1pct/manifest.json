@@ -1,0 +1,486 @@
+{
+  "name": "Open Materials 2024 (OMat24)",
+  "scope": "Historical OMat24 1% training subset with accompanying validation and local test splits",
+  "source": "https://huggingface.co/datasets/facebook/OMAT24",
+  "license": "CC-BY-4.0",
+  "data_root": "raw",
+  "splits": {
+    "train": {
+      "structures": 1009850,
+      "shards": [
+        {
+          "family": "aimd-from-PBE-1000-npt",
+          "structures": 211578,
+          "database": {
+            "path": "train/aimd-from-PBE-1000-npt/train.aselmdb",
+            "bytes": 397492224,
+            "sha256": "ec55a38013eb2e7a60c3bed4a375e25e797730aa96ed5e7f00eef67c54f6e80b"
+          },
+          "metadata": {
+            "path": "train/aimd-from-PBE-1000-npt/metadata.npz",
+            "bytes": 1692890,
+            "sha256": "69b96fd6780126046715cae21cfcf8c44f5d9076570c483176526593f686c65d"
+          }
+        },
+        {
+          "family": "aimd-from-PBE-1000-nvt",
+          "structures": 201512,
+          "database": {
+            "path": "train/aimd-from-PBE-1000-nvt/train.aselmdb",
+            "bytes": 377532416,
+            "sha256": "acac5dae2b147f1193a0cfe0e32510272ade131c48ce7b9e45103babbaaa7bae"
+          },
+          "metadata": {
+            "path": "train/aimd-from-PBE-1000-nvt/metadata.npz",
+            "bytes": 1612362,
+            "sha256": "e4fba6efec60beaa51e855926f944efaabdd4cf50368b85c473d9504451c0db5"
+          }
+        },
+        {
+          "family": "aimd-from-PBE-3000-npt",
+          "structures": 60477,
+          "database": {
+            "path": "train/aimd-from-PBE-3000-npt/train.aselmdb",
+            "bytes": 348000256,
+            "sha256": "f9c9c2b8cf156192dd1a40e6cf2ccdf67c1b88ce410a29bfebee84640da68e68"
+          },
+          "metadata": {
+            "path": "train/aimd-from-PBE-3000-npt/metadata.npz",
+            "bytes": 484082,
+            "sha256": "41801ddb1f03390e34f39f9834a4578c3e8a7948381df575fbf139706ca7b9c4"
+          }
+        },
+        {
+          "family": "aimd-from-PBE-3000-nvt",
+          "structures": 78011,
+          "database": {
+            "path": "train/aimd-from-PBE-3000-nvt/train.aselmdb",
+            "bytes": 449531904,
+            "sha256": "c5b315b3170eee4e22e4748ab64ba6989cb220a731710f102baa7c2f9e6f77be"
+          },
+          "metadata": {
+            "path": "train/aimd-from-PBE-3000-nvt/metadata.npz",
+            "bytes": 624354,
+            "sha256": "cd0cc4132d6140d712e16722606ae5efcd6ac5f101e59a791aa1f79e065158af"
+          }
+        },
+        {
+          "family": "rattled-1000",
+          "structures": 113337,
+          "database": {
+            "path": "train/rattled-1000/train.aselmdb",
+            "bytes": 381587456,
+            "sha256": "cabe8f4f432377edfbecace94c6ec1ca5dda4291af2201187a5c384d98cf486c"
+          },
+          "metadata": {
+            "path": "train/rattled-1000/metadata.npz",
+            "bytes": 906962,
+            "sha256": "9cd3aa430d48a57e83112164fe3ed1757446780a5f64c6b5e6d02e584f8a58bc"
+          }
+        },
+        {
+          "family": "rattled-1000-subsampled",
+          "structures": 38603,
+          "database": {
+            "path": "train/rattled-1000-subsampled/train.aselmdb",
+            "bytes": 133099520,
+            "sha256": "025aadc433b27394253ea14c3a7e432e7d05a2fb0a67793f4b34cfa8097d350b"
+          },
+          "metadata": {
+            "path": "train/rattled-1000-subsampled/metadata.npz",
+            "bytes": 309090,
+            "sha256": "3e3272da112da9a0ca88e91e14add8087d3024875335c4326cbc30e3edfd9171"
+          }
+        },
+        {
+          "family": "rattled-300",
+          "structures": 62894,
+          "database": {
+            "path": "train/rattled-300/train.aselmdb",
+            "bytes": 212717568,
+            "sha256": "452eeec438b74c324d3d992631058ef2d7f1004ee8ab1ad19969387f5eb034b8"
+          },
+          "metadata": {
+            "path": "train/rattled-300/metadata.npz",
+            "bytes": 503418,
+            "sha256": "51488476b876d9b9fefe138afc6e588cb0e682f848340d815f2fb2e479934b2e"
+          }
+        },
+        {
+          "family": "rattled-300-subsampled",
+          "structures": 34462,
+          "database": {
+            "path": "train/rattled-300-subsampled/train.aselmdb",
+            "bytes": 119259136,
+            "sha256": "945b7540af5a5a316443b84b29b09a0adc19ff45be0521d9c09792f1455b95df"
+          },
+          "metadata": {
+            "path": "train/rattled-300-subsampled/metadata.npz",
+            "bytes": 275962,
+            "sha256": "c9b5c57c34bb984b415e6ffa700c8fe71532ce8962493d34158c0f5ac96dece6"
+          }
+        },
+        {
+          "family": "rattled-500",
+          "structures": 68885,
+          "database": {
+            "path": "train/rattled-500/train.aselmdb",
+            "bytes": 233836544,
+            "sha256": "d9a70609682053173cd071df764c336fab7b1239921bd03ad1e07649cd2decf5"
+          },
+          "metadata": {
+            "path": "train/rattled-500/metadata.npz",
+            "bytes": 551346,
+            "sha256": "ec4b513f5af23b60cbe09ca824ae4938f7bd1b175a66dab4abbd2f6bc8a73541"
+          }
+        },
+        {
+          "family": "rattled-500-subsampled",
+          "structures": 39548,
+          "database": {
+            "path": "train/rattled-500-subsampled/train.aselmdb",
+            "bytes": 136032256,
+            "sha256": "8220c972dd8b01ef56d53ce987f194af93b787dc2a6de553346339a6fc8c184f"
+          },
+          "metadata": {
+            "path": "train/rattled-500-subsampled/metadata.npz",
+            "bytes": 316650,
+            "sha256": "d017b70aeeac957f5773dd6a3fcdc63877ba7da11833b4633259755cd9f64f42"
+          }
+        },
+        {
+          "family": "rattled-relax",
+          "structures": 100543,
+          "database": {
+            "path": "train/rattled-relax/train.aselmdb",
+            "bytes": 201736192,
+            "sha256": "d7be82771964f04109b97619ff6d7010c79ce7b2c55b69c298b73eba4ed7e138"
+          },
+          "metadata": {
+            "path": "train/rattled-relax/metadata.npz",
+            "bytes": 804610,
+            "sha256": "ea8d831ce50222473b25245c49a31cc7fabf88bb35f4c9d2aabc45631fa36d33"
+          }
+        }
+      ]
+    },
+    "val": {
+      "structures": 107732,
+      "shards": [
+        {
+          "family": "aimd-from-PBE-1000-npt",
+          "structures": 22357,
+          "database": {
+            "path": "val/aimd-from-PBE-1000-npt/val.aselmdb",
+            "bytes": 39239680,
+            "sha256": "713f0c1d109684fe9f87166aefec27b2291fb257966a75cd66ed472336834262"
+          },
+          "metadata": {
+            "path": "val/aimd-from-PBE-1000-npt/metadata.npz",
+            "bytes": 179122,
+            "sha256": "20ceb55b18bc2f942b34b27f6ec61dbf9afca00b3c0da76dee6037ae4d7d715f"
+          }
+        },
+        {
+          "family": "aimd-from-PBE-1000-nvt",
+          "structures": 21558,
+          "database": {
+            "path": "val/aimd-from-PBE-1000-nvt/val.aselmdb",
+            "bytes": 37752832,
+            "sha256": "d9ee97d64798bd1894deda1e36184e6e13f80cde7ad61fea0c18d5c0db173e5e"
+          },
+          "metadata": {
+            "path": "val/aimd-from-PBE-1000-nvt/metadata.npz",
+            "bytes": 172730,
+            "sha256": "878e19b8de5f8faa01f6db71c0e81f9dfddfaff4bb9b8a6f395e199665674c0a"
+          }
+        },
+        {
+          "family": "aimd-from-PBE-3000-npt",
+          "structures": 6524,
+          "database": {
+            "path": "val/aimd-from-PBE-3000-npt/val.aselmdb",
+            "bytes": 35885056,
+            "sha256": "c3859b2f592eabe3003b369d62088ab0143a03d1b28310466a0ba90e7b5d5224"
+          },
+          "metadata": {
+            "path": "val/aimd-from-PBE-3000-npt/metadata.npz",
+            "bytes": 52458,
+            "sha256": "479f6fc4a996ce89e9b41d355b46fe69010eeceff4e85ed2588f50a9723ed633"
+          }
+        },
+        {
+          "family": "aimd-from-PBE-3000-nvt",
+          "structures": 8406,
+          "database": {
+            "path": "val/aimd-from-PBE-3000-nvt/val.aselmdb",
+            "bytes": 46620672,
+            "sha256": "cb605f0edd353ef1c59b5073f70c868ffc7794d394b8eff3c211a4e691ce10fb"
+          },
+          "metadata": {
+            "path": "val/aimd-from-PBE-3000-nvt/metadata.npz",
+            "bytes": 67514,
+            "sha256": "8fa78df606dd029d9f924e95d03e9f0b8bce818e9a59d07ba1e5094b99b3d5cc"
+          }
+        },
+        {
+          "family": "rattled-1000",
+          "structures": 12293,
+          "database": {
+            "path": "val/rattled-1000/val.aselmdb",
+            "bytes": 36327424,
+            "sha256": "b74f80e6841b2c3d2f30277b9cafffecd83aada669ef6648220e70dc4f26e938"
+          },
+          "metadata": {
+            "path": "val/rattled-1000/metadata.npz",
+            "bytes": 98610,
+            "sha256": "2d6484ac4f238235b2f4181436b82ec7d1eeb5bc8c2cbc38f8ef179e6b59fe7f"
+          }
+        },
+        {
+          "family": "rattled-1000-subsampled",
+          "structures": 4178,
+          "database": {
+            "path": "val/rattled-1000-subsampled/val.aselmdb",
+            "bytes": 12931072,
+            "sha256": "c507e3383fc325b2ce5d03f96c7c8ec97cf1f4877801849954ab9f73a15e0835"
+          },
+          "metadata": {
+            "path": "val/rattled-1000-subsampled/metadata.npz",
+            "bytes": 33690,
+            "sha256": "160405c54e5042efee51cb17a965ce6cec376ac6973b05170dae409619ec4c31"
+          }
+        },
+        {
+          "family": "rattled-300",
+          "structures": 6859,
+          "database": {
+            "path": "val/rattled-300/val.aselmdb",
+            "bytes": 20344832,
+            "sha256": "b01bfd5aa5f7f605be789e85ffc84b54a398aac7634137eeae59e65826841cab"
+          },
+          "metadata": {
+            "path": "val/rattled-300/metadata.npz",
+            "bytes": 55138,
+            "sha256": "d43fa8038014b9906f0fed2573e2964a6740bcd1af509d3a59a6096ab1aec0ab"
+          }
+        },
+        {
+          "family": "rattled-300-subsampled",
+          "structures": 3739,
+          "database": {
+            "path": "val/rattled-300-subsampled/val.aselmdb",
+            "bytes": 11739136,
+            "sha256": "3826c7f65318311a095dcb49c8d7ad5e518b77d5350c3326842e00ff2e31a037"
+          },
+          "metadata": {
+            "path": "val/rattled-300-subsampled/metadata.npz",
+            "bytes": 30178,
+            "sha256": "5e6ea5676cbffc7c5276e62b3215dfe0fd4e9dc56ca5f6d595b8d7b92e7e374c"
+          }
+        },
+        {
+          "family": "rattled-500",
+          "structures": 7516,
+          "database": {
+            "path": "val/rattled-500/val.aselmdb",
+            "bytes": 22736896,
+            "sha256": "eb24c5ac8a9c2a5eb6041a36d508c7f02dc7c0e2e9020161372f0f3f83d81167"
+          },
+          "metadata": {
+            "path": "val/rattled-500/metadata.npz",
+            "bytes": 60394,
+            "sha256": "f51e703348b258d2f22ffa0d17350bba028020c3e77725b23d8e8c96d44ac9a5"
+          }
+        },
+        {
+          "family": "rattled-500-subsampled",
+          "structures": 4306,
+          "database": {
+            "path": "val/rattled-500-subsampled/val.aselmdb",
+            "bytes": 13373440,
+            "sha256": "7a6e902968d7d878926f35310587a668982577712ef75b2c180ede4e11bd4ffe"
+          },
+          "metadata": {
+            "path": "val/rattled-500-subsampled/metadata.npz",
+            "bytes": 34714,
+            "sha256": "9087b5a74bd79160ed35fc47a4cb0e9426fa02ca5ccc2c272ef5706167db689e"
+          }
+        },
+        {
+          "family": "rattled-relax",
+          "structures": 9996,
+          "database": {
+            "path": "val/rattled-relax/val.aselmdb",
+            "bytes": 17539072,
+            "sha256": "1d7577378cb5a5366f394aa4e1f7e46cab34c29f6aae67d522b14676887fdb05"
+          },
+          "metadata": {
+            "path": "val/rattled-relax/metadata.npz",
+            "bytes": 80234,
+            "sha256": "83ebc23324693901bc3ccfb6a5303063a45f76f19e40cfff07e200b7b60252f7"
+          }
+        }
+      ]
+    },
+    "test": {
+      "structures": 53727,
+      "shards": [
+        {
+          "family": "aimd-from-PBE-1000-npt",
+          "structures": 9392,
+          "database": {
+            "path": "test/aimd-from-PBE-1000-npt/test.aselmdb",
+            "bytes": 15904768,
+            "sha256": "f56b39c4ef48b9f2010d2f9c62d501ef6f0e901328aceabbb23321754076ea8e"
+          },
+          "metadata": {
+            "path": "test/aimd-from-PBE-1000-npt/metadata.npz",
+            "bytes": 75402,
+            "sha256": "1bc767b17c355e4ae25cabe677d50489a12aeeb6eaa66da5640276e68c3602af"
+          }
+        },
+        {
+          "family": "aimd-from-PBE-1000-nvt",
+          "structures": 13346,
+          "database": {
+            "path": "test/aimd-from-PBE-1000-nvt/test.aselmdb",
+            "bytes": 22474752,
+            "sha256": "63a42182c63fffc167556751887772a5aabe7bdcbf7ec8e4894c9f7b8ced3c3a"
+          },
+          "metadata": {
+            "path": "test/aimd-from-PBE-1000-nvt/metadata.npz",
+            "bytes": 107034,
+            "sha256": "d242a4d7fba6e445a8a9dced46eae1a2459356594507f40975400680817490c6"
+          }
+        },
+        {
+          "family": "aimd-from-PBE-3000-npt",
+          "structures": 3033,
+          "database": {
+            "path": "test/aimd-from-PBE-3000-npt/test.aselmdb",
+            "bytes": 17989632,
+            "sha256": "c472fff6ab8f002b543224f20762b7f40b16e859d583f97d79b2d816b3fccb0a"
+          },
+          "metadata": {
+            "path": "test/aimd-from-PBE-3000-npt/metadata.npz",
+            "bytes": 24530,
+            "sha256": "dde6933bb4ddb733357b29319dd6e5199c63dea9430a309ba1784ec65a658ccd"
+          }
+        },
+        {
+          "family": "aimd-from-PBE-3000-nvt",
+          "structures": 3925,
+          "database": {
+            "path": "test/aimd-from-PBE-3000-nvt/test.aselmdb",
+            "bytes": 22917120,
+            "sha256": "c0047cf66a397d2ecec8f4472eaa444079d970404f2ec5ad3947dcdd1ac2fc9e"
+          },
+          "metadata": {
+            "path": "test/aimd-from-PBE-3000-nvt/metadata.npz",
+            "bytes": 31666,
+            "sha256": "ea4dfe8a8067bada06b07ca2603c08c30690289a97dca77e0c37f42d5effe06f"
+          }
+        },
+        {
+          "family": "rattled-1000",
+          "structures": 6749,
+          "database": {
+            "path": "test/rattled-1000/test.aselmdb",
+            "bytes": 19988480,
+            "sha256": "eee5d49dd26360cf5a933fe4e4decd411ac5016f90335ea05ddcc8987297a43e"
+          },
+          "metadata": {
+            "path": "test/rattled-1000/metadata.npz",
+            "bytes": 54258,
+            "sha256": "a148b7a54efd644159e1448ab52e3d1768ad22f5c04d21b8d004b8b159a627f4"
+          }
+        },
+        {
+          "family": "rattled-1000-subsampled",
+          "structures": 1488,
+          "database": {
+            "path": "test/rattled-1000-subsampled/test.aselmdb",
+            "bytes": 4542464,
+            "sha256": "c2c19f4a016ed62daa21478d5f80c84793e61f6ba41161111a57d0ac55f29b5d"
+          },
+          "metadata": {
+            "path": "test/rattled-1000-subsampled/metadata.npz",
+            "bytes": 12170,
+            "sha256": "13abfb685db51a3ffe966ca35983da0fdc38dd0e4aca75e88353ee2f0facbe66"
+          }
+        },
+        {
+          "family": "rattled-300",
+          "structures": 3307,
+          "database": {
+            "path": "test/rattled-300/test.aselmdb",
+            "bytes": 9359360,
+            "sha256": "64d46de3b6ab0b2f22165f38d2895af30cf483ff75bf8625794c7a9a2fec3ac4"
+          },
+          "metadata": {
+            "path": "test/rattled-300/metadata.npz",
+            "bytes": 26722,
+            "sha256": "1e36ca8c4f663f8b0a1af42440ff07c1272d2ec800b0983cd03b8b949ebe9cf1"
+          }
+        },
+        {
+          "family": "rattled-300-subsampled",
+          "structures": 2218,
+          "database": {
+            "path": "test/rattled-300-subsampled/test.aselmdb",
+            "bytes": 6651904,
+            "sha256": "4451fc572df037597c72f2241d45e6a236e9dfb631a76b70c327ec1a588d4460"
+          },
+          "metadata": {
+            "path": "test/rattled-300-subsampled/metadata.npz",
+            "bytes": 18010,
+            "sha256": "56b9237109ab71c7ac1dd7d30c076874ebf6fac53383904d08934d040e0b9f35"
+          }
+        },
+        {
+          "family": "rattled-500",
+          "structures": 3605,
+          "database": {
+            "path": "test/rattled-500/test.aselmdb",
+            "bytes": 10440704,
+            "sha256": "470afeea2f8df11d2b14ee565ff4e03be7e163130259f1fd39787eef65f676ca"
+          },
+          "metadata": {
+            "path": "test/rattled-500/metadata.npz",
+            "bytes": 29106,
+            "sha256": "c81ae07e9a1f964bb373c8087d796dcd4d4613337742a041536a693fc1d2763f"
+          }
+        },
+        {
+          "family": "rattled-500-subsampled",
+          "structures": 2293,
+          "database": {
+            "path": "test/rattled-500-subsampled/test.aselmdb",
+            "bytes": 6778880,
+            "sha256": "fd45a177374640f192850aa61253449a299d98c8cb0636edae2121425b090141"
+          },
+          "metadata": {
+            "path": "test/rattled-500-subsampled/metadata.npz",
+            "bytes": 18610,
+            "sha256": "bef6e0f0c977dfbe4e505fb81be94dbce08cee00133ad882684a1b403df99ea7"
+          }
+        },
+        {
+          "family": "rattled-relax",
+          "structures": 4371,
+          "database": {
+            "path": "test/rattled-relax/test.aselmdb",
+            "bytes": 7503872,
+            "sha256": "8ddbadba046a9ab00f2fc104b73c38c99ea7fd19e7ded89604b25231513d7699"
+          },
+          "metadata": {
+            "path": "test/rattled-relax/metadata.npz",
+            "bytes": 35234,
+            "sha256": "bf6940a4930d87e989d18066bad5a2401084ac20ed134adacdfe211fe49fa43e"
+          }
+        }
+      ]
+    }
+  }
+}

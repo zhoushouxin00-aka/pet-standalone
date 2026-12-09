@@ -1,0 +1,14 @@
+architecture:
+  training:
+    num_epochs: 10
+    learning_rate: 0.0001
+    best_model_metric: loss
+    loss:
+      energy:
+        type: mse
+        weight: 1.0
+        gradients:
+          positions: {type: mse, weight: 1.0}
+          strain: {type: mse, weight: 1.0}
+      non_conservative_force: {type: mse, weight: 0.05}
+      non_conservative_stress: {type: mse, weight: 0.05}

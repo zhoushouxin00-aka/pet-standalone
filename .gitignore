@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+runs/
+extensions/
+*.ckpt
+*.pt
+*.tar.gz
+*.tar.zst
+/data/prepared/
+/data/omat24-1pct/raw/
